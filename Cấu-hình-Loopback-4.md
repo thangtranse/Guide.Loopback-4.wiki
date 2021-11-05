@@ -25,4 +25,8 @@ Sau khi cài xong, thêm đoạn script bên dưới vào file package.json
 "start:watch": "tsc-watch --target es2017 --outDir ./dist --onSuccess \"node .\"",
 ```
 
-Bộ này khi cài và cấu hình thành công
+Bộ này khi cài và cấu hình thành công mỗi lần bạn thay đổi code và lưu lại project sẽ tự động restart.
+Lưu ý: tsc-watch nó sẽ không nhận biệt được khi bạn tạo file mới, nên khi tạo file mới thì bạn cần phải tắt và khởi động lại
+
+
+
