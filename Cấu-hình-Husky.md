@@ -1,0 +1,1 @@
+Hướng dẫn cấu hình Husky cho project. Vì project đã được cài đặt sẵn lint, prettier, eslint nên chỉ cần cài đặt thêm Husky để nâng cao chất lượng làm việc nhóm lên thôi. Nếu các bạn dev một mình thì có thể khỏi cần thiết lập phần này.
